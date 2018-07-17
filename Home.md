@@ -14,8 +14,8 @@ Currently this gem is still in development and nearing complete working package.
 And software only works with pileup as input files, use of bam and vcf files will be implemented in future
         
         
-## Installation
+[Installation](https://github.com/shyamrallapalli/cheripic/wiki/1.-Installation)
 
 
-## Usage
+[Usage](https://github.com/shyamrallapalli/cheripic/wiki/2.-Usage-Instructions)
 
