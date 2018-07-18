@@ -12,6 +12,8 @@ is a ruby tools to pick causative mutation from bulks segregant sequencing.
            
 Currently the command line tool is near complete working package and is still in development.
 And CHERIPIC works with pileup, bam and vcf files as input files.
+
+**Authors/Developers**: Shyam Rallapalli, Martin Page and Dan MacLean
         
    
 ## Table of Contents
