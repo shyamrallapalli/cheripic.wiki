@@ -10,8 +10,8 @@
 Computing Homozygosity Enriched Regions In genomes to Prioritize Identification of Candidate variants (CHERIPIC), 
 is a ruby tools to pick causative mutation from bulks segregant sequencing.     
            
-Currently this gem is still in development and nearing complete working package.
-And software only works with pileup as input files, use of bam and vcf files will be implemented in future
+Currently the command line tool is near complete working package and is still in development.
+And CHERIPIC works with pileup, bam and vcf files as input files.
         
    
 ## Table of Contents
