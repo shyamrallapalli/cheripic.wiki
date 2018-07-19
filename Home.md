@@ -25,5 +25,5 @@ A web app is available at [http://cheripic.tsl.ac.uk/](http://cheripic.tsl.ac.uk
    
 [2. Usage Instructions](https://github.com/shyamrallapalli/cheripic/wiki/2.-Usage-Instructions)
 
-[3. FAQs](https://github.com/shyamrallapalli/cheripic/wiki/3.-FAQs)
+[3. FAQ](https://github.com/shyamrallapalli/cheripic/wiki/3.-FAQ)
    
